@@ -106,11 +106,11 @@ In simple words, it determines how many steps the filter takes each time it move
 ## 5. Output Size Formula
 
 The output feature map dimensions can be calculated using:
-
+$$
 \[
 Output = \left\lfloor \frac{N-F+2P}{S} \right\rfloor + 1
 \]
-
+$$
 Where:
 
 - **N** = Input image dimension
@@ -131,15 +131,16 @@ Given:
 - Stride = 1
 
 Using the formula:
-
+$$
 \[
 Output = \frac{5-3+2(0)}{1}+1
 \]
-
+$$
+$$
 \[
 Output = 3
 \]
-
+$$
 Therefore, the output feature map size is **3 × 3**.
 
 ### Effect of Different Strides
