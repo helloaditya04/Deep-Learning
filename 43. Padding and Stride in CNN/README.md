@@ -107,9 +107,9 @@ In simple words, it determines how many steps the filter takes each time it move
 
 The output feature map dimensions can be calculated using:
 $$
-\[
+
 Output = \left\lfloor \frac{N-F+2P}{S} \right\rfloor + 1
-\]
+
 $$
 Where:
 
@@ -132,14 +132,14 @@ Given:
 
 Using the formula:
 $$
-\[
+
 Output = \frac{5-3+2(0)}{1}+1
-\]
+
 $$
 $$
-\[
+
 Output = 3
-\]
+
 $$
 Therefore, the output feature map size is **3 × 3**.
 
