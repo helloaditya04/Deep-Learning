@@ -120,15 +120,15 @@ In simple words, it determines how many steps the filter takes each time it move
 The output feature map dimensions can be calculated using:
 
 ```math
-Output = \left\lfloor \frac{i-k+2P}{S} \right\rfloor + 1
+Output = \left\lfloor \frac{i-k+2p}{s} \right\rfloor + 1
 ```
 
 Where:
 
 - **i** = Input image dimension
 - **k** = Filter (kernel) dimension
-- **P** = Padding
-- **S** = Stride
+- **p** = Padding
+- **s** = Stride
 - **Output** = Output feature map dimension
 
 The formula is applied separately to height and width.
