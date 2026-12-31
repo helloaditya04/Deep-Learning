@@ -1,5 +1,17 @@
 # Padding and Stride in CNN
 
+## 📑 Table of Contents
+
+1. [Introduction](#1-introduction)
+2. [Padding in CNN](#2-padding-in-cnn)
+3. [Stride in CNN](#3-stride-in-cnn)
+4. [Difference Between Padding and Stride](#4-difference-between-padding-and-stride)
+5. [Output Size Formula](#5-output-size-formula)
+6. [Padding vs Stride: Key Takeaways](#6-padding-vs-stride-key-takeaways)
+7. [Conclusion](#7-conclusion)
+
+---
+
 ## 1. Introduction
 
 In a Convolutional Neural Network (CNN), **Padding and Stride** are two important parameters used during the convolution operation.
@@ -106,11 +118,11 @@ In simple words, it determines how many steps the filter takes each time it move
 ## 5. Output Size Formula
 
 The output feature map dimensions can be calculated using:
-$$
 
+```math
 Output = \left\lfloor \frac{N-F+2P}{S} \right\rfloor + 1
+```
 
-$$
 Where:
 
 - **N** = Input image dimension
@@ -131,16 +143,15 @@ Given:
 - Stride = 1
 
 Using the formula:
-$$
 
+```math
 Output = \frac{5-3+2(0)}{1}+1
+```
 
-$$
-$$
-
+```math
 Output = 3
+```
 
-$$
 Therefore, the output feature map size is **3 × 3**.
 
 ### Effect of Different Strides
